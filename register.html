@@ -1,0 +1,39 @@
+<?php
+include 'db.php';
+?>
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FarmLease - Register</title>
+</head>
+<body>
+
+<h1>Create Account</h1>
+
+<form method="POST">
+
+    <label>Name:</label><br>
+    <input type="text" name="name" required><br><br>
+
+    <label>Phone:</label><br>
+    <input type="text" name="phone" required><br><br>
+
+    <label>Email:</label><br>
+    <input type="email" name="email"><br><br>
+
+    <label>Password:</label><br>
+    <input type="password" name="password" required><br><br>
+
+    <label>Account Type:</label><br>
+    <select name="role">
+        <option value="owner">Land Owner</option>
+        <option value="farmer">Farmer</option>
+    </select><br><br>
+
+    <button type="submit" name="register">Register</button>
+
+</form>
+
+</body>
+</html>
